@@ -1,0 +1,18 @@
+{
+  "name": "Flightpath, le jeu",
+  "short_name": "Flightpath",
+  "description": "Cours de pilote de ligne en micro-leçons illustrées de 2 à 5 minutes (Part-CAT, IFR, performances), avec écoute audio et entraînement aux attentes.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D2260",
+  "theme_color": "#0D2260",
+  "lang": "fr",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

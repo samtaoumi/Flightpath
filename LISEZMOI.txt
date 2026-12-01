@@ -1,0 +1,137 @@
+FLIGHTPATH, LE JEU (v10) : cours de pilote de ligne en micro-leçons
+
+CE QUE CONTIENT CETTE VERSION (v9)
+- Tout le programme Part-CAT avion utile au pilote de ligne (hors hélicoptères), plus l’IFR :
+  74 micro-leçons, 18 modules, 239 questions, rangés en 6 chapitres sur la carte :
+  1. L’équipage (ORO) : commandant et FTL, composition, PNC, adaptation et LIFUS, expérience récente.
+  2. Règles générales (CAT.GEN) : autorité du commandant, poste de pilotage et porte sécurisée,
+     documents à bord et au sol, marchandises dangereuses et armes, enregistreurs, suivi des vols.
+  3. Procédures d’exploitation (CAT.OP) : préparation et plan de vol, altitudes minimales, moindre bruit,
+     ACAS et TAWS, équipage aux postes et repos contrôlé, passagers particuliers, briefing et ceintures,
+     avitaillement avec passagers, carburant, dégagements et météo, givrage et état des pistes (RWYCC).
+  4. Masse et performances (CAT.POL) : masses, masses forfaitaires, pesée et devis de masse,
+     performances classe A, classes B et C.
+  5. Minima et vol aux instruments : minima, approches, attentes, calcul mental.
+  6. Équipements et autorisations : MEL, enregistreurs, équipements de secours, survol de l’eau et ELT,
+     RVSM et oxygène, LVO, ETOPS, PBN et marchandises dangereuses.
+  Les chiffres ont été vérifiés dans les Easy Access Rules for Air Operations (édition de mars 2026).
+- Ta progression est conservée : les nouvelles leçons s’insèrent à leur place dans le programme.
+- Examen de 10 questions par module (80 % pour valider). Chaque module validé tamponne une piste
+  extrême dans le passeport (18 pistes, de Lukla à Longyearbyen).
+
+NOUVEL ONGLET MÉTÉO (à côté d’Attentes)
+Tout le Guide aviation Météo-France 2024 est dans l’appli, en français et en anglais :
+- Cours : 43 micro-leçons en 8 modules (préparer la météo du vol, cartes TEMSI, symboles des cartes,
+  WINTEM, fronts et images, METAR et SPECI, TAF, SIGMET-AIRMET-MAA, notions de météo), 129 questions,
+  avec fiches de révision, examens de module et « Examen blanc météo » (20 questions, 75 %).
+  Leurs questions entrent dans la mémoire longue et la révision du jour, comme le reste.
+- Symboles : les 25 symboles du temps significatif de la TEMSI, la localisation (COT, LAN, LOC, MAR, MON,
+  SFC, VAL) et les visibilités V0 à V8, les fronts et systèmes de la TEMSI, les lignes de zones,
+  l’axe de jet et les cartouches d’isothermes, la carte des fronts (actifs et peu actifs, A et D),
+  les barbules de la WINTEM et les couleurs du radar. Touche un symbole pour sa définition (et
+  sa traduction). Deux quiz : « Que représente ce symbole ? » et « Trouve le symbole ».
+- Décodage : un METAR ou un TAF généré à chaque fois ; touche un groupe pour le décoder, ou
+  « Tout décoder ». Quiz METAR et quiz TAF de 10 groupes. Les 14 messages commentés du guide
+  (METAR, SPECI, TAF, SIGMET de turbulence, d’orages, de givrage et de cendres, MAA), groupe par
+  groupe, avec leur traduction complète.
+- Lexique : toutes les définitions du guide et tous les codes (TEMPO, BECMG, PROB, NSC, NCD,
+  ISOL/OCNL/FRQ/EMBD, codes de temps présent, abréviations SIGMET et MAA, organismes…), avec
+  recherche, filtres et un quiz du lexique.
+
+LE CONTENU EN FRANÇAIS OU EN ANGLAIS, QUELLE QUE SOIT LA LANGUE DE L’APPLI
+- Dans une leçon ou un quiz, les boutons FR et EN en haut changent la langue du contenu à tout moment
+  (cartes, questions, réponses, correction, schéma et voix), sans perdre ta réponse. Le choix est retenu.
+- Après chaque réponse : « Voir l’explication en français » (ou en anglais) affiche la bonne réponse et
+  l’explication dans l’autre langue, juste en dessous. Aussi dans « Revoir mes réponses ».
+- Fiches : boutons FR et EN en haut de l’onglet Fiches et dans la visionneuse. La fiche entière
+  (titres, chiffres, schéma, voix) passe dans la langue choisie.
+- Attentes : un bouton affiche l’explication détaillée dans l’autre langue.
+- Réglages → Contenu bilingue : langue des leçons, langue des fiches, et option pour toujours voir
+  l’explication dans les deux langues.
+
+APPRENDRE POUR LE LONG TERME
+- Mémoire longue : chaque question d’une leçon terminée entre dans ta révision. Bonne réponse : elle
+  revient dans 3 jours, puis 7, 14, 30, 60 et 120 jours. Erreur : elle revient le lendemain et repart
+  du début. Une question n’est jamais oubliée par l’appli.
+- Quiz → « Révision du jour » : jusqu’à 15 questions arrivées à échéance (environ 5 minutes).
+  Le badge de l’onglet Quiz indique combien t’attendent aujourd’hui.
+- Sur la carte, une bulle 🔁 apparaît à côté d’une leçon dont des questions sont à revoir.
+- Quiz → « Examen blanc Part-CAT » : 20 questions mélangées sur tout ce que tu as vu, 75 % pour réussir,
+  comme aux examens théoriques EASA. Ton meilleur score est gardé.
+- Profil → Programme : avancement par chapitre et par module, questions suivies, questions ancrées
+  (30 jours et plus) et meilleur examen blanc.
+
+NOUVELLE INTERFACE
+- Accueil : une carte de progression, découpée en 6 chapitres par des panneaux jaunes. Les 74 leçons sont des pastilles colorées reliées par un chemin
+  jaune qui monte ; la leçon du moment est mise en avant avec une bulle « C’est parti ». Chaque module
+  commence par une bannière (touche-la : liste des leçons, écoute, fiche, examen) et se termine par
+  un examen avec 3 étoiles. Les leçons terminées ont une pastille pour ouvrir leur fiche.
+- En haut : ta série, ton objectif du jour (touche-le pour voir ton vol du jour) et ton niveau.
+- Quiz : le quiz du jour, « Quiz-moi » sur tes dernières leçons, tes erreurs à revoir, l’historique
+  et un quiz par module.
+- Fin de leçon ou de quiz : étoiles, score, réponses maîtrisées ou à renforcer, et « Revoir mes réponses ».
+- Profil : grade, niveau, statistiques, programme, insignes, passeport, hangar, grades, carnet et réglages.
+
+FICHES DE RÉVISION (onglet Fiches)
+- Une fiche par leçon terminée, qui tient sur un écran, au style « fiche papier surlignée » :
+  à gauche la colonne des chiffres clés surlignés, à droite le point à retenir et son explication
+  (les chiffres du texte sont aussi surlignés), plus le schéma et la référence réglementaire.
+- Une grande fiche d’une page par module terminé : tous les chiffres clés de ses leçons, en deux colonnes.
+- Chaque module a sa couleur. Bouton œil : cache les chiffres pour t’interroger ; touche une ligne
+  pour la révéler.
+- Ouvre une fiche en plein écran, touche-la pour masquer les boutons, puis fais une capture d’écran.
+  Glisse à gauche ou à droite pour passer d’une fiche à l’autre ; le haut-parleur lit la fiche.
+- En fin de leçon, un bouton ouvre directement la fiche ; quand un module est terminé, sa fiche
+  d’une page est proposée.
+
+ÉCOUTE VOCALE
+- Bouton haut-parleur : lit la carte, la question avec ses réponses A à D, ou la correction.
+- Bouton casque (écoute automatique) : les cartes sont lues puis s’enchaînent toutes seules,
+  les questions et les corrections sont lues aussi.
+- « Écouter le module » : tout un module lu comme un podcast, avec choix de la vitesse.
+- Le texte est adapté à l’oral (kt → nœuds, ft → pieds, FL140 → niveau 140, CAT II → catégorie 2…).
+- Réglages → Voix : choix de la voix et de la vitesse. Pour une voix beaucoup plus naturelle sur iPhone :
+  Réglages → Accessibilité → Contenu énoncé → Voix → Français, télécharger une voix « Améliorée » ou
+  « Premium », puis la choisir dans l’app.
+
+ATTENTES (onglet dédié)
+- Chaque exercice : un repère, un niveau, un axe, un sens de virage et un cap d’arrivée.
+- Bonne entrée : une deuxième question demande comment la voler (cap, temps, sens des virages).
+- Erreur : explication pas à pas (côté attente, calcul de d, secteurs de cette attente en caps réels,
+  pourquoi ta réponse ne marche pas, comment voler la bonne entrée, temps et vitesse au niveau donné),
+  avec l’animation de l’avion qui vole l’entrée.
+- Suivi de ta réussite par type d’entrée ; le simulateur propose plus souvent celle que tu maîtrises le moins.
+
+GAGNER DE L’XP
+- 10 XP par leçon terminée, 4 XP par bonne réponse, 20 XP quand l’objectif du jour est atteint
+  (nombre de leçons réglable, 3 par défaut), 15 XP de plus avec 80 % de bonnes réponses ou plus,
+  1 XP par bonne réponse aux attentes (15 maximum par jour).
+- Série de jours : une leçon, 5 questions ou 10 bonnes réponses aux attentes valident la journée.
+  Un jour manqué ne casse pas la série, deux oui.
+
+INSTALLER SUR L’IPHONE (tous les fichiers de ce dossier ensemble)
+1. Publier le dossier sur un hébergement HTTPS statique. Exemple avec GitHub Pages, faisable depuis l’iPhone :
+   a. Sur github.com, créer un dépôt public (par exemple « flightpath »).
+   b. « Add file » → « Upload files » → sélectionner tous les fichiers du dossier → « Commit changes ».
+   c. Settings → Pages → Source : « Deploy from a branch », branche main, dossier / (root) → Save.
+   d. Après une minute, l’adresse s’affiche : https://ton-pseudo.github.io/flightpath/
+   Si tu héberges déjà une ancienne version, remplace simplement les anciens fichiers par ceux-ci.
+2. Ouvrir cette adresse dans Safari → bouton Partager → « Sur l’écran d’accueil ».
+3. Lancer l’app depuis l’icône. Après un premier chargement, elle fonctionne hors ligne.
+
+REPRENDRE TES DONNÉES DE L’ANCIENNE VERSION
+- À la même adresse, la progression est reprise automatiquement : niveau, XP, série, leçons, insignes,
+  tampons et statistiques d’attente sont conservés.
+- Sinon : dans l’ancienne app, Réglages → Exporter (ou Copier la sauvegarde),
+  puis dans la nouvelle : Réglages → Importer un fichier (ou Coller une sauvegarde).
+
+SAUVEGARDE
+- Les données restent sur l’iPhone (pas de compte, pas de serveur) et ne se synchronisent pas
+  entre appareils. Pense à Réglages → Exporter un fichier de temps en temps.
+
+À SAVOIR
+- Sources : EASA Easy Access Rules for Air Operations (Part-CAT, ORO, SPA), édition de mars 2026 ; Part-FCL ;
+  PANS-OPS (Doc 8168) ; CS-25. Les règles de pouce (calcul mental, correction de vent) sont signalées.
+  Le manuel d’exploitation de ta compagnie et les supports de ton ATO restent la référence.
+- Les niveaux et grades sont symboliques, sans rapport avec une qualification réelle.
+- Le bouton « Copier le bilan de la semaine » prépare un texte à coller dans ton assistant IA.
